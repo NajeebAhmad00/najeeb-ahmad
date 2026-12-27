@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://najeebahmad00.github.io/najeeb-ahmad/sitemap.xml
