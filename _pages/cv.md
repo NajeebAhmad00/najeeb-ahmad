@@ -1,54 +1,55 @@
 ---
-layout: page
-permalink: /cv/
+layout: default
 title: CV
+permalink: /cv/
 description: Academic curriculum vitae.
 nav: true
-nav_order: 4
+nav_order: 5
 ---
 
-## Research profile
+<style>
+.na-card {background:var(--global-card-bg-color,var(--global-bg-color,#fff));border:1px solid var(--global-divider-color,rgba(127,127,127,.26));border-radius:8px;color:var(--global-text-color,inherit);box-shadow:0 2px 8px rgba(0,0,0,.045)}
+.na-muted {color:var(--global-text-color-light,#757575);font-size:.86rem}
+.na-chip {font-size:.76rem;display:inline-block;border:1px solid var(--global-theme-color,#247b96);color:var(--global-theme-color,#247b96);border-radius:4px;padding:.16rem .45rem;font-weight:600;line-height:1.3}
+.na-link {color:var(--global-theme-color,#247b96)}
 
-Computer Science and Engineering (AI) graduate interested in trustworthy and resource-efficient AI. Former machine learning intern at IIT Delhi, first author of an accepted VLM research paper, and co-author of a published IEEE conference paper.
+.na-cv-grid{display:grid;grid-template-columns:minmax(165px,23%) minmax(0,1fr);gap:2rem;align-items:start;margin-top:1rem}
+.na-cv-toc{position:sticky;top:88px;max-height:calc(100vh - 130px);overflow:auto;border-left:2px solid var(--global-divider-color,#ddd);padding:0 0 0 .7rem}
+.na-cv-toc a{display:block;padding:.34rem 0;color:var(--global-text-color,inherit);font-size:.9rem;text-decoration:none;line-height:1.3}
+.na-cv-toc a:hover,.na-cv-toc a.is-active{color:var(--global-theme-color,#247b96);font-weight:600}
+.na-cv-main{min-width:0}
+.na-cv-intro{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;margin-bottom:1.65rem}
+.na-cv-intro h1{margin:0 0 .45rem;line-height:1.2}
+.na-cv-intro p{margin:0}
+.na-cv-download{white-space:nowrap;display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--global-theme-color,#247b96);border-radius:5px;padding:.5rem .7rem;text-decoration:none!important;font-weight:600;font-size:.9rem}
+.na-cv-card{padding:1.25rem 1.35rem;margin-bottom:1rem;scroll-margin-top:86px}
+.na-cv-card h2{font-size:1.65rem;font-weight:500;line-height:1.25;margin:0 0 1rem}
+.na-cv-card p{margin:.35rem 0 .7rem}
+.na-contact{display:grid;grid-template-columns:minmax(110px,31%) minmax(0,1fr);gap:.4rem 1rem;margin:0}
+.na-contact dt{font-weight:600}.na-contact dd{margin:0;overflow-wrap:anywhere}
+.na-cv-entry{display:grid;grid-template-columns:120px minmax(0,1fr);gap:1rem;padding:.2rem 0 .85rem}
+.na-cv-entry+.na-cv-entry{border-top:1px solid var(--global-divider-color,#ddd);padding-top:1rem}
+.na-cv-role{font-weight:600;line-height:1.5;overflow-wrap:anywhere}
+.na-cv-sub{font-size:.91rem;color:var(--global-text-color-light,#777);margin:.25rem 0 .4rem}
+.na-cv-card li{margin:.3rem 0}
+.na-cv-card ul{padding-left:1.25rem;margin:.5rem 0}
+.na-project-cv+.na-project-cv{border-top:1px solid var(--global-divider-color,#ddd);padding-top:.6rem}
+@media(max-width:760px){.na-cv-grid{grid-template-columns:1fr;gap:1rem}.na-cv-toc{position:static;display:flex;flex-wrap:wrap;max-height:none;gap:.3rem .8rem;padding:0 0 .7rem;border:0;border-bottom:1px solid var(--global-divider-color,#ddd)}.na-cv-toc a{font-size:.8rem}.na-cv-card{padding:1rem}.na-cv-entry{grid-template-columns:1fr;gap:.4rem}.na-cv-intro{align-items:center}.na-cv-card h2{font-size:1.4rem}}
+@media(max-width:430px){.na-contact{grid-template-columns:1fr;gap:.14rem}.na-contact dd{margin-bottom:.4rem}.na-cv-download{font-size:.78rem}}
+</style>
 
-## Education
-
-**B.Tech in Computer Science and Engineering (Artificial Intelligence)**  
-Jamia Hamdard, New Delhi | October 2022 – May 2026
-
-## Research experience
-
-### Machine Learning Intern — IIT Delhi
-
-*MDIT Lab, SeNSE | August 2024 – July 2025*  
-Supervisor: Prof. Shahid Malik
-
-- Developed and evaluated machine learning pipelines for depression detection using functional near-infrared spectroscopy (fNIRS) signals, including evaluation under noisy conditions.
-- Preprocessed EEG data and trained machine learning models for depression detection.
-- Developed a vision–language model pipeline for extracting invoice amounts from PDF documents.
-- Deployed a dry/wet waste classification system on Raspberry Pi for edge inference.
-
-## Publications
-
-- **First author:** One Signal, Two Settings: Cross-Modal Grounding for Object Hallucination Detection under Prompted and Open-Ended Generation. INSPIRE STEMAL 2027 — Accepted.
-- **Co-author:** Fabric Sorting System Using Computer Vision and Capacitive Sensing for Smart Textile Recycling. IEEE APSCON 2026 — Published. [DOI](https://doi.org/10.1109/APSCON68325.2026.11497502).
-- **Co-author:** What Persists After Post-Training? A Controlled Multi-Model Study of Anti-Muslim Bias Across LLM Development Stages. MusIML 2026 CCIS Proceedings — Submitted.
-
-## Awards
-
-- **Second Place — AMD AI Reinforcement Learning Hackathon (2026)**, among more than 200 teams and 1,000 participants.
-
-## Technical skills
-
-- **AI and machine learning:** LLMs, VLMs, Transformers, computer vision, NLP, fine-tuning, reinforcement learning and model evaluation.
-- **Frameworks:** PyTorch, Hugging Face Transformers, TensorFlow, Unsloth, scikit-learn and OpenCV.
-- **Programming and tools:** Python, JavaScript, NumPy, Pandas, Matplotlib, Git, LaTeX, FastAPI and PostgreSQL.
-
-## Certifications and training
-
-- Vizuara: Build LLMs from Scratch, Reasoning LLMs from Scratch, Transformers for Vision and Multimodal LLMs
-- Coursera: Machine Learning Specialization, Deep Learning Specialization
-
-## Contact
-
-[Email](mailto:najeebshoeb@gmail.com) · [GitHub](https://github.com/NajeebAhmad00) · [LinkedIn](https://www.linkedin.com/in/najeeb-ahmad-498159241/)
+<div class="na-cv-grid" markdown="0">
+<nav class="na-cv-toc" aria-label="CV contents"><a href="#contact">Contact information</a><a href="#summary">Professional summary</a><a href="#experience">Research experience</a><a href="#interests">Research interests</a><a href="#education">Education</a><a href="#publications">Publications</a><a href="#research-projects">Research projects</a><a href="#projects">Engineering projects</a><a href="#awards">Awards</a><a href="#skills">Technical skills</a><a href="#training">Training and certifications</a></nav>
+<div class="na-cv-main">
+<header class="na-cv-intro"><div><h1>CV</h1><p>Academic curriculum vitae.</p></div><a class="na-cv-download" href="{{ '/assets/pdf/Najeeb_Ahmad_Public_CV.pdf' | relative_url }}" aria-label="Download the public CV PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a></header>
+<section class="na-card na-cv-card" id="contact"><h2>Contact information</h2><dl class="na-contact"><dt>Name</dt><dd>Najeeb Ahmad</dd><dt>Professional title</dt><dd>Computer Science & AI graduate · Trustworthy and resource-efficient AI</dd><dt>Email</dt><dd><a href="mailto:najeebshoeb@gmail.com">najeebshoeb@gmail.com</a></dd><dt>Website</dt><dd><a href="https://najeebahmad00.github.io/najeeb-ahmad/">najeebahmad00.github.io/najeeb-ahmad/</a></dd></dl></section><section class="na-card na-cv-card" id="summary"><h2>Professional summary</h2><p>Computer Science and Engineering (Artificial Intelligence) graduate from Jamia Hamdard with research experience in reliable and resource-efficient AI, especially language and vision-language models. First author of an accepted VLM hallucination-detection paper and co-author of a published IEEE sensing conference paper. Former machine learning intern at IIT Delhi.</p></section><section class="na-card na-cv-card" id="experience"><h2>Research experience</h2><div class="na-cv-entry"><div class="na-cv-period"><span class="na-chip">Aug 2024 – Jul 2025</span></div><div><div class="na-cv-role">Machine Learning Intern</div><div class="na-cv-sub">MDIT Lab, SeNSE, IIT Delhi · Supervisor: Prof. Shahid Malik</div><ul><li>Developed and evaluated fNIRS and EEG-based depression classification pipelines.</li><li>Investigated robustness of physiological signal classification under simulated noise.</li><li>Developed vision-language model-based invoice extraction and an edge-based waste classification system.</li></ul></div></div></section><section class="na-card na-cv-card" id="interests"><h2>Research interests</h2><ul><li>Vision-language models: internal grounding signals and object hallucination detection.</li><li>Small language models: self-critique reliability, error correction and overcorrection.</li><li>Trustworthy AI: bias, factuality, robustness and reliable model evaluation.</li><li>Resource-efficient AI: efficient inference, fine-tuning and compact multimodal models.</li><li>Applied machine learning: physiological signals and practical computer vision.</li></ul></section><section class="na-card na-cv-card" id="education"><h2>Education</h2><div class="na-cv-entry"><div class="na-cv-period"><span class="na-chip">2022–2026</span></div><div><div class="na-cv-role">B.Tech, Computer Science and Engineering (Artificial Intelligence)</div><div class="na-cv-sub">Jamia Hamdard, New Delhi, India</div><p>Relevant studies include machine learning, neural networks and deep learning, speech and natural language processing, multi-agent systems, data science and digital image processing.</p><a href="{{ '/coursework/' | relative_url }}">View coursework by subject and semester</a></div></div></section><section class="na-card na-cv-card" id="publications"><h2>Publications</h2><div class="na-cv-entry"><div class="na-cv-period"><span class="na-chip">2027</span></div><div><div class="na-cv-role">One Signal, Two Settings: Cross-Modal Grounding for Object Hallucination Detection under Prompted and Open-Ended Generation</div><div class="na-cv-sub">INSPIRE STEMAL 2027, VIT Bhopal (Accepted)</div><p><strong>Najeeb Ahmad</strong>, Mohd Ahmed, Nafisur Rehman, Shahab Saquib Sohail. First-author work on cross-modal grounding for hallucination detection in small vision-language models.</p></div></div><div class="na-cv-entry"><div class="na-cv-period"><span class="na-chip">2026</span></div><div><div class="na-cv-role"><a href="https://doi.org/10.1109/APSCON68325.2026.11497502">Fabric Sorting System Using Computer Vision and Capacitive Sensing for Smart Textile Recycling</a></div><div class="na-cv-sub">IEEE Applied Sensing Conference (APSCON 2026) (Published)</div><p>Md Kaunain Bin Mahtab, Abdullah Tariq, Mudra Chavda, Junaid Sahibole, <strong>Najeeb Ahmad</strong>, Shahid Malik.</p></div></div><div class="na-cv-entry"><div class="na-cv-period"><span class="na-chip">2026</span></div><div><div class="na-cv-role">What Persists After Post-Training? A Controlled Multi-Model Study of Anti-Muslim Bias Across LLM Development Stages</div><div class="na-cv-sub">MusIML 2026 CCIS Proceedings (Submitted)</div><p>Mohammad Areeb Uddin, Mujeeb Nouman, Mohd Ahmed, Naved Alam, <strong>Najeeb Ahmad</strong>.</p></div></div></section><section class="na-card na-cv-card" id="research-projects"><h2>Research projects</h2><ul><li>Object hallucination in small VLMs: compared hidden-state grounding signals between object tokens and image patches, evaluating prompted and open-ended generation. First-author paper accepted for INSPIRE STEMAL 2027.</li><li>fNIRS depression detection: preprocessing, classical ML classification and robustness testing under simulated noise.</li><li>EEG depression detection: comparison of reduced-channel and multichannel EEG feature representations.</li><li>Small language model self-critique: exploring when repeated correction prompts introduce new errors (ongoing exploratory work).</li></ul></section><section class="na-card na-cv-card" id="projects"><h2>Engineering projects</h2><div class="na-project-cv"><strong><a href="{{ '/projects/amd-rl-hackathon/' | relative_url }}">Multi-Agent Reasoning System</a></strong><p>Developed a two-agent system for question generation and answer generation during a 24-hour hackathon.</p></div><div class="na-project-cv"><strong><a href="{{ '/projects/gpt2-instruction-model/' | relative_url }}">GPT-2 from Scratch &amp; Instruction Fine-Tuning</a></strong><p>Implemented GPT-2 Medium in PyTorch and adapted it for instruction-following conversations.</p></div><div class="na-project-cv"><strong><a href="{{ '/projects/invoice-extraction/' | relative_url }}">Vision-Language Invoice Extraction</a></strong><p>Explored vision-language models for document understanding and structured extraction of key invoice fields.</p></div><div class="na-project-cv"><strong><a href="{{ '/projects/smart-waste-classifier/' | relative_url }}">Smart Waste Classification</a></strong><p>Developed a computer vision classifier to distinguish dry and wet waste for an automated smart bin.</p></div></section><section class="na-card na-cv-card" id="awards"><h2>Awards</h2><div class="na-cv-entry"><div class="na-cv-period"><span class="na-chip">Apr 2026</span></div><div><div class="na-cv-role">Second place — AMD AI Reinforcement Learning Hackathon</div><div class="na-cv-sub">Team achievement</div><p>Second place among more than 200 teams and 1,000 participants.</p></div></div></section><section class="na-card na-cv-card" id="skills"><h2>Technical skills</h2><dl class="na-contact"><dt>Programming</dt><dd>Python, JavaScript</dd><dt>Machine learning and deep learning</dt><dd>PyTorch, Hugging Face Transformers, Unsloth, TensorFlow, OpenCV, scikit-learn</dd><dt>Data and development</dt><dd>NumPy, Pandas, Matplotlib, Git, GitHub, LaTeX, FastAPI, PostgreSQL</dd></dl></section><section class="na-card na-cv-card" id="training"><h2>Training and certifications</h2><p><b>Coursera</b></p><ul><li>Machine Learning Specialization</li><li>Deep Learning Specialization</li></ul><p><b>Vizuara — independent study</b></p><ul><li>Build LLMs from Scratch</li><li>Reasoning LLMs from Scratch</li><li>Transformers for Vision and Multimodal LLMs</li></ul></section>
+</div>
+</div>
+<script>
+(function(){
+const nav=document.querySelector('.na-cv-toc'); if(!nav)return;
+const links=Array.from(nav.querySelectorAll('a'));const cards=links.map(a=>document.getElementById(a.hash.slice(1)));
+function update(){let current=0;cards.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<=120)current=i;});links.forEach((a,i)=>{a.classList.toggle('is-active',i===current);if(i===current)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});}
+window.addEventListener('scroll',update,{passive:true});update();
+})();
+</script>
