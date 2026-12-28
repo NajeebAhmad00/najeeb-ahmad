@@ -1,0 +1,20 @@
+---
+title: Multi-Agent Reasoning System
+description: Second place at the AMD AI Reinforcement Learning Hackathon, 2026.
+category: AI systems & engineering
+importance: 1
+icon: trophy
+layout: page
+permalink: /projects/amd-rl-hackathon/
+portfolio_project: true
+---
+
+**GPT-OSS-20B · Qwen2.5-14B-Instruct · Unsloth**
+
+Developed a two-agent system for question generation and answer generation during a 24-hour hackathon.
+
+**Approach and contributions**
+
+- Used GPT-OSS-20B to generate synthetic training examples.
+- Fine-tuned Qwen2.5-14B-Instruct using Unsloth.
+- Team secured second place among more than 200 participating teams.
