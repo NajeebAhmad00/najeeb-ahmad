@@ -1,65 +1,30 @@
 ---
 layout: page
-title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+title: projects
+description: Selected AI research and engineering projects.
 nav: true
-nav_order: 3
-display_categories: [work, fun]
-horizontal: false
+nav_order: 2
 ---
 
-<!-- pages/projects.md -->
-<div class="projects">
-{% if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category }}</h2>
-  </a>
-  {% assign categorized_projects = site.projects | where: "category", category %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-  {% endfor %}
+### Two-Agent Reasoning System
 
-{% else %}
+Developed a two-agent system at the AMD AI Reinforcement Learning Hackathon, with one agent generating reasoning questions and another producing answers. My contributions included synthetic data generation using GPT-OSS-20B and instruction fine-tuning of Qwen2.5-14B-Instruct with Unsloth.
 
-<!-- Display projects without categories -->
+**Achievement:** Second place among more than 200 teams and 1,000 participants.
 
-{% assign sorted_projects = site.projects | sort: "importance" %}
+### Fine-Tuned Small Language Model Web Application
 
-  <!-- Generate cards for each project -->
+Implemented GPT-2 Medium in PyTorch, fine-tuned the model on instruction data and developed a conversational web application with FastAPI and PostgreSQL.
 
-{% if page.horizontal %}
+### Physiological Signal Classification
 
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
-</div>
+Investigated machine learning methods for depression detection using fNIRS and EEG signals, focusing on preprocessing, classification and robustness evaluation.
+ 
+### Invoice Amount Extraction using Vision–Language Models
+
+Developed a pipeline for extracting final invoice amounts from complex PDF documents, automating a previously manual workflow during my IIT Delhi internship.
+
+### Dry/Wet Waste Classification on Raspberry Pi
+
+Developed and deployed a computer vision classifier for real-time waste segregation on a resource-constrained Raspberry Pi.
