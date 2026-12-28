@@ -2,16 +2,18 @@
 layout: about
 title: about
 permalink: /
-subtitle: AI Research | Computer Science and Engineering (AI) | Jamia Hamdard
+subtitle: B.Tech Computer Science and Engineering (AI), Jamia Hamdard · Trustworthy and Resource-Efficient AI
 
 profile:
   align: right
-  image: null
+  image: null # Set to prof_pic.jpg after uploading your own photo to assets/img/
   image_circular: false
   more_info: >
+    <p>Jamia Hamdard</p>
     <p>New Delhi, India</p>
+    <p>najeebshoeb@gmail.com</p>
 
-selected_papers: false
+selected_papers: true
 social: false
 
 announcements:
@@ -25,95 +27,39 @@ latest_posts:
   limit: 3
 ---
 
-I am a Computer Science and Engineering (Artificial Intelligence) graduate from Jamia Hamdard, New Delhi, interested in developing **reliable and resource-efficient AI systems**. My research focuses on understanding the behaviour of language and vision–language models, particularly how hallucinations arise and how they can be detected using internal model representations.
+I am a Computer Science and Engineering (Artificial Intelligence) graduate from Jamia Hamdard, New Delhi. My research focuses on **trustworthy and resource-efficient artificial intelligence**, particularly the reliability of language and vision–language models when they generate, evaluate and revise their responses.
 
-I previously worked as a Machine Learning Intern at the MDIT Lab, SeNSE, Indian Institute of Technology Delhi, where I worked on machine learning for physiological signals, computer vision and vision–language models.
+I am the first author of a research paper on cross-modal grounding for object hallucination detection in small vision–language models, accepted at INSPIRE STEMAL 2027, and a co-author of a published IEEE Applied Sensing Conference (APSCON) paper. My research experience includes hidden-state analysis, controlled experiments on multimodal models, instruction fine-tuning and empirical model evaluation.
 
-I am currently seeking a **fully funded, research-based Master's programme in Artificial Intelligence for Fall 2027**. I welcome opportunities to collaborate with researchers working on trustworthy AI, multimodal learning and small language models.
+I previously worked as a Machine Learning Intern at the MDIT Lab, SeNSE, Indian Institute of Technology Delhi, under Prof. Shahid Malik. My work there covered machine learning for physiological signals, including fNIRS and EEG, vision–language model-based document extraction and computer vision for edge applications.
 
-[Email](mailto:najeebshoeb@gmail.com) · [GitHub](https://github.com/NajeebAhmad00) · [LinkedIn](https://www.linkedin.com/in/najeeb-ahmad-498159241/)
+[Email](mailto:najeebshoeb@gmail.com) · [GitHub](https://github.com/NajeebAhmad00) · [LinkedIn](https://www.linkedin.com/in/najeeb-ahmad-498159241/) · [CV]({{ '/cv/' | relative_url }})
 
-## Research interests
+**Research interests**
 
-- **Vision–language models:** Understanding cross-modal grounding, visual representations and object hallucination.
-- **Small language models:** Investigating the reliability of self-criticism, self-correction and reasoning in resource-constrained models.
-- **Trustworthy AI:** Evaluating hallucination, bias, robustness and reliability in modern AI systems.
-- **Efficient deep learning:** Fine-tuning and evaluating models under limited computational resources.
-- **Applied machine learning:** Developing AI methods for physiological signal analysis and real-world applications.
+- **Vision–language models:** How internal visual and textual representations can reveal object hallucinations and improve cross-modal grounding.
+- **Small language models:** Understanding when models reliably identify and correct errors, and when self-critique produces new errors.
+- **Trustworthy AI:** Evaluating hallucination, bias, robustness and the reliability of model-generated responses.
+- **Resource-efficient models:** Building and evaluating small models, with an interest in efficient inference and fine-tuning.
+- **Applied machine learning:** Using AI for physiological signal analysis and practical computer vision systems.
 
-## Education
+I also enjoy developing AI systems, from fine-tuning language models for conversational applications to building multi-agent reasoning systems. My team secured second place at the AMD AI Reinforcement Learning Hackathon in 2026.
 
-**B.Tech in Computer Science and Engineering (Artificial Intelligence)**  
-Jamia Hamdard, New Delhi, India | October 2022 – May 2026
+I am seeking a **fully funded, research-based Master's programme in Artificial Intelligence for Fall 2027**, with a focus on reliable and efficient language and multimodal models. I welcome research collaborations and discussions with prospective supervisors.
 
-## Selected publications
+## education
 
-### One Signal, Two Settings: Cross-Modal Grounding for Object Hallucination Detection under Prompted and Open-Ended Generation
+| Period | Degree and institution |
+| :--- | :--- |
+| Oct 2022 – May 2026 | **B.Tech in Computer Science and Engineering (Artificial Intelligence)** <br> Jamia Hamdard, New Delhi, India |
 
-**Najeeb Ahmad**, Mohd Ahmed, Nafisur Rehman, Shahab Saquib Sohail
+## news
 
-*INSPIRE STEMAL 2027, VIT Bhopal — Accepted for presentation*
-
-This work investigates whether small vision–language models (2–3B parameters) contain internal grounding signals that can distinguish real objects from hallucinated ones without training auxiliary classifiers. We compare object-token representations with image-patch representations across prompted and open-ended generation, using Qwen2.5-VL-3B and SmolVLM.
-
-**Key findings:** Cross-modal grounding scores achieved AUROC values of 0.808 and 0.829 in prompted generation and 0.775 and 0.702 in open-ended generation for the respective models. Objects consistently mentioned across repeated generations were also less likely to be hallucinated.
-
-**My role:** Research ideation, experimental design, experimentation, model evaluation and preparation of the initial manuscript draft.
-
-### Fabric Sorting System Using Computer Vision and Capacitive Sensing for Smart Textile Recycling
-
-Md Kaunain Bin Mahtab, Abdullah Tariq, Mudra Chavda, Junaid Sahibole, **Najeeb Ahmad**, Shahid Malik
-
-*IEEE Applied Sensing Conference (APSCON), 2026 — Published*
-
-The study combines computer vision and capacitive sensing to distinguish textiles by colour and material composition, supporting automated sorting for textile recycling.
-
-[DOI](https://doi.org/10.1109/APSCON68325.2026.11497502)
-
-### What Persists After Post-Training? A Controlled Multi-Model Study of Anti-Muslim Bias Across LLM Development Stages
-
-Mohammad Areeb Uddin, Mujeeb Nouman, Mohd Ahmed, Naved Alam, **Najeeb Ahmad**
-
-*MusIML 2026 CCIS Proceedings — Submitted*
-
-This study examines the persistence of bias across different stages of language model development and post-training.
-
-## Research experience
-
-### Machine Learning Intern — IIT Delhi
-
-*MDIT Lab, SeNSE | August 2024 – July 2025*  
-Supervisor: Prof. Shahid Malik
-
-- Developed and evaluated machine learning pipelines for depression detection using functional near-infrared spectroscopy (fNIRS) signals, including evaluation under noisy conditions.
-- Preprocessed EEG data and trained machine learning models for depression detection.
-- Developed a vision–language model pipeline for extracting invoice amounts from PDF documents.
-- Deployed a dry/wet waste classification system on Raspberry Pi for edge inference.
-
-## Selected projects
-
-### Two-Agent Reasoning System
-
-Developed a two-agent system at the AMD AI Reinforcement Learning Hackathon, with one agent generating reasoning questions and another producing answers. My contributions included synthetic data generation using GPT-OSS-20B and instruction fine-tuning of Qwen2.5-14B-Instruct with Unsloth.
-
-**Achievement:** Second place among more than 200 teams and 1,000 participants.
-
-### Fine-Tuned Small Language Model Web Application
-
-Implemented GPT-2 Medium in PyTorch, fine-tuned the model on instruction data and developed a conversational web application with FastAPI and PostgreSQL.
-
-### Physiological Signal Classification
-
-Investigated machine learning methods for depression detection using fNIRS and EEG signals, focusing on preprocessing, classification and robustness evaluation.
-
-## Awards
-
-- **Second Place — AMD AI Reinforcement Learning Hackathon**, 2026.
-
-## Technical skills
-
-- **AI and machine learning:** LLMs, VLMs, Transformers, computer vision, NLP, fine-tuning, reinforcement learning and model evaluation.
-- **Frameworks:** PyTorch, Hugging Face Transformers, TensorFlow, Unsloth, scikit-learn and OpenCV.
-- **Programming and tools:** Python, JavaScript, NumPy, Pandas, Matplotlib, Git, LaTeX, FastAPI and PostgreSQL.
-
-<!-- Optional: Add a link to a public, privacy-reviewed PDF of your academic CV. -->
+| Date | Update |
+| :--- | :--- |
+| Dec 2026 | I am seeking research-based Master's opportunities in AI for Fall 2027. |
+| Dec 2026 | My first-author VLM research paper, *One Signal, Two Settings*, was accepted at INSPIRE STEMAL 2027, VIT Bhopal. |
+| 2026 | Our paper on smart textile sorting was published in the IEEE Applied Sensing Conference (APSCON). [DOI](https://doi.org/10.1109/APSCON68325.2026.11497502) |
+| May 2026 | Completed my B.Tech in Computer Science and Engineering (Artificial Intelligence) at Jamia Hamdard. |
+| Apr 2026 | Our team secured second place at the AMD AI Reinforcement Learning Hackathon, competing against over 200 teams. |
+| Jul 2025 | Completed my machine learning internship at MDIT Lab, SeNSE, IIT Delhi. |
